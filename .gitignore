@@ -1,0 +1,41 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.so
+.Python
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# IDE и редакторы
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Операционные системы
+.DS_Store
+Thumbs.db
+
+# Логи и временные файлы
+*.log
+*.tmp
+
+# Конфигурационные файлы с секретами
+*.env
+.env.*
+!.env.example
+
+# Пользовательские данные приложения
+settings.json
+state.json
+sortmate.log
+
+# Файлы сортировки и корзины
+.sortmate_trash/
+.trash/

@@ -10,6 +10,10 @@ __pycache__/
 build/
 dist/
 *.spec
+SortMate.exe
+SortMate-*.exe
+output/
+exe/
 
 # IDE и редакторы
 .vscode/
